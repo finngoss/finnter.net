@@ -1,0 +1,28 @@
+/*========FONTS=========*/
+@font-face {
+    font-family: 'Ruritania';
+    font-weight: normal;
+    font-style: normal;
+    src: url('/assets/fonts/ruritania/Ruritania.ttf') format('truetype');
+}
+
+@font-face{
+    font-family: 'Shadowed';
+    font-weight: normal;
+    font-style: normal;
+    src: url('/assets/fonts/shadow-serif/SHADSER.TTF') format('truetype');
+}
+
+@font-face{
+    font-family: 'typewriter';
+    font-weight: normal;
+    font-style: normal;
+    src: url('/assets/fonts/typewriter/typewcond_regular.otf') format('opentype');
+}
+
+@font-face{
+    font-family: 'CotswoldLeaves';
+    font-weight: normal;
+    font-style: normal;
+    src: url('/assets/fonts/cotswold-leaves/JfCotswoldLeaves-g275.ttf') format('truetype');
+}
