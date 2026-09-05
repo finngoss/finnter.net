@@ -129,7 +129,7 @@ h1{
 
 
     padding: 2rem;
-    border-image: url('/assets/utena/utenafinished.gif') 13% 10% fill;
+    /* border-image: url('/assets/utena/utenafinished.gif') 13% 10% fill; */
 }
 
 #one{
