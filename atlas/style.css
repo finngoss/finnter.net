@@ -15,16 +15,34 @@ color: rgb(3, 127, 110);
 #atlas{
     background: lavender;
 }
-#atlas dl{
+
+blockquote {
+    margin: 20px;
+    padding: 10px;
+    width: fit-content;
+    background-color: palevioletred;
+    color: rgb(3, 237, 206);
+    border-color: rgb(3, 237, 206);
+    border: 5pt; 
+    border-style:dotted;
+    border-radius: 5px;
+    font-style: italic;
+}
+
+dl{
     display: flex;
     flex-direction: column;
     gap: 10px;
 }
 
-#atlas dt::before{
+dt {
+    font-weight:bold;
+}
+
+dt::before{
     content:"\2766";
 }
 
-#atlas dd::before{
+dd::before{
     content:"\2767";
 }
