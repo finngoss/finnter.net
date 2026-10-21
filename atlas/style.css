@@ -1,0 +1,30 @@
+#welcome{
+background: paleturquoise;
+}
+
+.whisper{
+margin: 10px;
+font-style: italic;
+color: rgb(3, 127, 110);
+}
+
+#about{
+    background: palegoldenrod;
+}
+
+#atlas{
+    background: lavender;
+}
+#atlas dl{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#atlas dt::before{
+    content:"\2766";
+}
+
+#atlas dd::before{
+    content:"\2767";
+}
