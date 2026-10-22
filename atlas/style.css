@@ -1,3 +1,8 @@
+html,body{
+    background: rgb(248, 239, 228);
+}
+
+
 #welcome{
 background: paleturquoise;
 }
@@ -24,7 +29,7 @@ blockquote {
     color: rgb(3, 237, 206);
     border-color: rgb(3, 237, 206);
     border: 5pt; 
-    border-style:dotted;
+    border-style:double0;
     border-radius: 5px;
     font-style: italic;
 }
@@ -40,9 +45,9 @@ dt {
 }
 
 dt::before{
-    content:"\2766";
+    content:"\2766\00A0";
 }
 
 dd::before{
-    content:"\2767";
+    content:"\2767\00A0";
 }
