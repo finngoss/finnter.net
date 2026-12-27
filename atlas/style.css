@@ -48,6 +48,10 @@ dt::before{
     content:"\2766\00A0";
 }
 
+dd{
+    font-size: 0.8rem;
+}
+
 dd::before{
     content:"\2767\00A0";
 }
